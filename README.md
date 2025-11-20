@@ -18,7 +18,7 @@ Me? I do the opposite.
 
 ## Here's How I Actually Spend My Days
 
-Some mornings, I'm elbow-deep in technical SEO audits, that is, the kind that reveal why a website is hemorrhaging traffic and how to fix it fast.
+Some mornings, I'm seriously deep in technical SEO audits, that is, the kind that reveal why a website is hemorrhaging traffic and how to fix it fast.
 
 Other days, I'm crafting landing pages so compelling that prospects can't help but take action. Then I run ads that put those pages in front of exactly the right eyeballs at exactly the right moment.
 
